@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  spark:
+    build: .
+    container_name: spark
+    ports:
+      - "4040:4040"   # Spark UI
+      - "7077:7077"   # Spark master 
+    volumes:
+      - /c/Users/c4dex/OneDrive/Desktop/cursos/dataeng/m4/app:/app
+      - ./results:/app/results  # Monta resultados fuera para acceder desde host
+    command: ["/bin/bash", "/app/scripts/run_jobs.sh"]

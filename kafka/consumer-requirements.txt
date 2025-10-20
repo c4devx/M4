@@ -1,0 +1,4 @@
+kafka-python
+requests
+confluent-kafka
+pyspark
